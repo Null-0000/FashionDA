@@ -1,0 +1,15 @@
+*.sh
+*.out
+*.log
+*.ipynb
+.venv/
+*.pyc
+*.h5
+show*
+*.pth
+ckpts
+data/
+**__pycache__/
+**.ipynb_checkpoints/
+*.zip
+*.h5
